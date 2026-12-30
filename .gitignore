@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.pyc
+*.exe
+*.log
+test_logs/
+last-run.txt
+hotkey-status.txt
+.env
